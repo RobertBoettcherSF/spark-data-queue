@@ -7,6 +7,20 @@
 
 ---
 
+## Contents
+
+- [Summary](#summary)
+- [Purpose](#purpose)
+- [Architecture](#architecture)
+- [Features](#features)
+- [Formal Verification](#formal-verification)
+- [Quick Start](#quick-start)
+- [Performance](#performance)
+- [Documentation](#documentation)
+- [License](#license)
+- [Contact](#contact)
+- [Tags](#tags)
+
 ## Summary
 
 A thread-safe, formally verified FIFO queue in SPARK/Ada for embedded real-time systems.
@@ -182,22 +196,6 @@ end Simple_Example;
 
 ---
 
-## Version History
-
-| Version | Date       | Changes |
-|---------|------------|---------|
-| 0.01    | 2024-01-XX | Initial release: Basic queue implementation with SPARK verification |
-| 0.02    | 2024-01-XX | Fix: GPR files corrected (Timeout attribute removed) |
-| 0.03    | 2024-01-XX | Fix: Root-level GPR file added, versions updated |
-| 0.04    | 2024-01-XX | Refactor: Simplified to root directory only |
-| 0.05    | 2024-01-XX | Fix: Removed SPARK contracts from spec, simplified for compatibility |
-| 0.06    | 2024-01-XX | Fix: Added pragma SPARK_Mode to spec and body for generic package analysis |
-| 0.07    | 2024-01-XX | Fix: Added concrete instantiation for SPARK analysis of generic package |
-| 0.08    | 2024-01-XX | Fix: Corrected instantiation file - single compilation unit, matching name |
-| 0.09    | 2024-01-XX | All files in English, README updated, GNATprove running successfully |
-
----
-
 ## Documentation
 
 ### SPARK Resources
@@ -234,3 +232,5 @@ This project is licensed under the MIT License - see [LICENSE](LICENSE) for deta
 ---
 
 *Created with love for safe embedded systems*
+
+The version history is in [CHANGELOG.md](CHANGELOG.md).
